@@ -1,10 +1,10 @@
 :root {
-  --color-bg: #D96846;
-  --color-primary: #CDCBD6;
-  --color-tertiary: #ffffff;
-  --color-secondary: #D6CADD;
-  --color-airplane: #EFC2B5;
-  --color-menu-bg: #E07856;
+  --color-bg: #1F3D2B;
+  --color-primary: #E8DCC4;
+  --color-tertiary: #E8DCC4;
+  --color-secondary: #8B5CF6;
+  --color-airplane: #8B5CF6;
+  --color-menu-bg: #16301F;
 }
 
 * {
