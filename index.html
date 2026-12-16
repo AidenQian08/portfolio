@@ -56,65 +56,20 @@
   </section>
 
   <!-- Projects Section -->
-  <!-- To add a new project: copy a .project-item block and paste it at the TOP of .project-list -->
+  <!-- To add a new project: add an entry to the PROJECTS array at the top of script.js -->
   <section class="projects animate-on-scroll" id="projects">
     <h2 class="projects-title">Projects</h2>
-    <div class="project-list">
-      <!-- Project 3 (Fullstack App) -->
-      <div class="project-item">
-        <button class="project-header" aria-expanded="false">
-          <span class="project-title">ServeIQ</span>
-          <span class="project-chevron">&#9662;</span>
-        </button>
-        <div class="project-content">
-          <div class="project-content-inner">
-            <p class="project-description">
-              A tennis app that tracks points and match statistics, as well as offering suggestions on serving location.
-            </p>
-            <div class="project-links">
-              <a href="https://github.com/AidenQian08/ServeIQ" target="_blank" class="project-link">GitHub</a>
-              <a href="https://serve-iq-delta.vercel.app/" target="_blank" class="project-link">View App</a>
-            </div>
-          </div>
-        </div>
-      </div>
 
-      <!-- Project 2 (Blog Post) -->
-      <div class="project-item">
-        <button class="project-header" aria-expanded="false">
-          <span class="project-title">A Comparative Study of the Computer Programming Capabilities of Generative AI Models</span>
-          <span class="project-chevron">&#9662;</span>
-        </button>
-        <div class="project-content">
-          <div class="project-content-inner">
-            <p class="project-description">
-              A study analyzing the differences in the coding abilities and behaviors of Claude, ChatGPT, and Gemini.
-            </p>
-            <div class="project-links">
-              <a href="https://github.com/AidenQian08/analyzing_ai_coding_ability" target="_blank" class="project-link">GitHub</a>
-              <a href="https://drive.google.com/file/d/1LjBj_ZA4pQ75_a6IQA4_pxqsDCUN6A0Z/view" target="_blank" class="project-link">Read Post</a>
-            </div>
-          </div>
-        </div>
-      </div>
+    <div class="wheel-stage" id="projectWheel">
+      <div class="wheel-hub" aria-hidden="true"></div>
+    </div>
 
-      <!-- Project 1 (Blog Post) -->
-      <div class="project-item">
-        <button class="project-header" aria-expanded="false">
-          <span class="project-title">The Underlying Differences Between AI and Human Coding</span>
-          <span class="project-chevron">&#9662;</span>
-        </button>
-        <div class="project-content">
-          <div class="project-content-inner">
-            <p class="project-description">
-              A study analyzing the different patterns found in human and generative AI (ChatGPT) coding.
-            </p>
-            <div class="project-links">
-              <a href="https://github.com/AidenQian08/comparing_ai_and_human_code" target="_blank" class="project-link">GitHub</a>
-              <a href="https://drive.google.com/file/d/1PGR2xiEhA0GAFHtne27bZnDAa1ohD4vb/view" target="_blank" class="project-link">Read Post</a>
-            </div>
-          </div>
-        </div>
+    <div class="project-detail" id="projectDetail">
+      <div class="project-detail-inner">
+        <button class="project-detail-close" aria-label="Close project details">&#10005;</button>
+        <h3 class="project-detail-title"></h3>
+        <p class="project-detail-description"></p>
+        <div class="project-detail-links"></div>
       </div>
     </div>
   </section>
